@@ -1,0 +1,8 @@
+
+ชื่อผู้ใช้งาน+รหัสผ่าน (หน้าlogin/Backoffice)
+User : Shabu1@gmail.com		
+Password User : Shabu1
+
+ชื่อสมาชิก (หน้าลงทะเบียนเพื่อเขียนรีวิว)
+Member : Member1@gmail.com
+Password Member : Member1
